@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krishna Saner — Software Developer & AI Enthusiast</title>
+  <meta name="description" content="Portfolio of Krishna Saner — final-year CS student at DY Patil University, Pune. Python developer, AI enthusiast, builder of intelligent systems.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ═══════════ NAVBAR ═══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-accent-line"></div>
+    <div class="nav-inner">
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <span class="nav-dot" aria-hidden="true">·</span>
+        <a href="#work">Work</a>
+        <span class="nav-dot" aria-hidden="true">·</span>
+        <a href="#projects">Projects</a>
+        <span class="nav-dot" aria-hidden="true">·</span>
+        <a href="#skills">Skills</a>
+        <span class="nav-dot" aria-hidden="true">·</span>
+        <a href="#contact">Contact</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════ SECTION 1 — HERO ═══════════ -->
+  <section id="hero" class="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-label">SOFTWARE DEVELOPER &amp; AI ENTHUSIAST</p>
+      <h1 class="hero-name">Krishna Saner</h1>
+      <p class="hero-tagline">Building intelligent systems at the intersection of software, data and design.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-solid-hero">View My Work</a>
+        <a href="https://drive.google.com/file/d/1fHhdbtUN2GLXoYHpR3VfDvdX0GF5pVNH/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-ghost-hero">Download Resume</a>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+    </div>
+    <div class="hero-fade"></div>
+  </section>
+
+  <!-- ═══════════ SECTION 2 — ABOUT ═══════════ -->
+  <section id="about" class="section bg-cream">
+    <div class="container">
+      <p class="label">ABOUT ME</p>
+      <h2 class="heading">Who I Am</h2>
+
+      <div class="about-grid">
+        <div class="about-bio">
+          <p>I'm a final-year Computer Science student at DY Patil University, Pune, with a deep interest in building things that actually work — from AI-powered platforms to deployed web applications. My CGPA is 7.64 and I graduate in May 2026.</p>
+          <p>I've interned across Python development, full-stack engineering, AI agent development and artificial intelligence research. Each experience pushed me to think beyond just writing code — to understand systems, users and outcomes.</p>
+          <p>Outside of tech, I served as Student Coordinator for my college's Training and Placement Cell — which taught me more about communication, stakeholder management and deadline pressure than any classroom did.</p>
+
+          <div class="stat-row">
+            <div class="stat-card">
+              <div class="stat-num">4</div>
+              <div class="stat-lbl">Internships</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">6+</div>
+              <div class="stat-lbl">Projects Deployed</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num">2026</div>
+              <div class="stat-lbl">Graduating</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-card-wrap">
+          <div class="profile-card">
+            <div class="profile-photo-wrap">
+              <img
+                src="img/profile.jpg"
+                alt="Krishna Saner"
+                class="profile-photo"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+              >
+              <div class="profile-fallback" style="display:none;">KS</div>
+            </div>
+            <h3 class="profile-name">Krishna Saner</h3>
+            <p class="profile-role">CS Student &amp; Developer</p>
+            <p class="profile-loc">Pune, Maharashtra</p>
+            <span class="badge-otw">Open to Work</span>
+            <div class="profile-divider"></div>
+            <div class="profile-socials">
+              <a href="https://www.linkedin.com/in/krishna-saner" target="_blank" rel="noopener" class="social-pill">LinkedIn</a>
+              <a href="https://github.com/krishnasaner" target="_blank" rel="noopener" class="social-pill">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 3 — EXPERIENCE ═══════════ -->
+  <section id="work" class="section bg-alt">
+    <div class="container">
+      <p class="label">EXPERIENCE</p>
+      <h2 class="heading">Where I've Worked</h2>
+
+      <div class="timeline">
+
+        <article class="tl-entry anim-in">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div class="tl-left">
+                <div class="tl-company-row">
+                  <img class="co-logo" src="https://media.licdn.com/dms/image/v2/C560BAQE-7-WcTCN7_A/company-logo_200_200/company-logo_200_200/0/1678078268727?e=1781136000&v=beta&t=gcO3N2igB-1lpm7Da5sgn6TYvVF9U5WDoSGWEZ2U7Q" alt="Alar Innovations" onerror="this.style.display='none'">
+                  <span class="co-name">Alar Innovations</span>
+                </div>
+                <p class="tl-role">Python Developer Intern</p>
+              </div>
+              <div class="tl-right">
+                <p class="tl-period">January 2024 – January 2025</p>
+                <p class="tl-loc">Pune, India</p>
+              </div>
+            </div>
+            <div class="tl-divider"></div>
+            <p class="tl-desc">Worked on Python-based backend development and automation. Built and maintained APIs, debugged applications, managed databases and contributed to improving application performance. Gained hands-on experience with version control, testing and documentation.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">REST APIs</span><span class="tag">Databases</span><span class="tag">Git</span><span class="tag">Debugging</span></div>
+          </div>
+        </article>
+
+        <article class="tl-entry anim-in">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div class="tl-left">
+                <div class="tl-company-row">
+                  <img class="co-logo" src="https://media.licdn.com/dms/image/v2/C560BAQEV4l5LZKqmrQ/company-logo_200_200/company-logo_200_200/0/1642055757069/golden_bird_educationgbe_logo?e=1781136000&v=beta&t=Cenpn5Rx-U-A0027YVuFALSbPiGhkXloUGr-edl5uL8" alt="GoldenBird Education" onerror="this.style.display='none'">
+                  <span class="co-name">GoldenBird Education</span>
+                </div>
+                <p class="tl-role">Software Trainee</p>
+              </div>
+              <div class="tl-right">
+                <p class="tl-period">February 2025 – June 2025</p>
+                <p class="tl-loc">Pune, India</p>
+              </div>
+            </div>
+            <div class="tl-divider"></div>
+            <p class="tl-desc">Built and deployed 3+ full-stack apps using Python, Flask, Django and Tkinter with SQLite and MySQL. Implemented REST APIs, secure authentication for 500+ users and optimized backend performance. Collaborated on code reviews, CI/CD basics and deployments.</p>
+            <div class="tags"><span class="tag">Flask</span><span class="tag">Django</span><span class="tag">MySQL</span><span class="tag">SQLite</span><span class="tag">Authentication</span><span class="tag">CI/CD</span></div>
+          </div>
+        </article>
+
+        <article class="tl-entry anim-in">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div class="tl-left">
+                <div class="tl-company-row">
+                  <img class="co-logo" src="https://media.licdn.com/dms/image/v2/C560BAQEV4l5LZKqmrQ/company-logo_200_200/company-logo_200_200/0/1642055757069/golden_bird_educationgbe_logo?e=1781136000&v=beta&t=Cenpn5Rx-U-A0027YVuFALSbPiGhkXloUGr-edl5uL8" alt="GoldenBird Education" onerror="this.style.display='none'">
+                  <span class="co-name">GoldenBird Education</span>
+                </div>
+                <p class="tl-role">AI Agent Development &amp; Training Intern</p>
+              </div>
+              <div class="tl-right">
+                <p class="tl-period">July 2025 – August 2025</p>
+                <p class="tl-loc">Pune, India</p>
+              </div>
+            </div>
+            <div class="tl-divider"></div>
+            <p class="tl-desc">Worked on AI-enabled product features including NLP-based analysis tools and API-driven systems. Helped define MVP scope, success metrics and technical constraints. Coordinated with developers on implementation and contributed to documentation and system scalability discussions.</p>
+            <div class="tags"><span class="tag">NLP</span><span class="tag">AI Agents</span><span class="tag">LangChain</span><span class="tag">MVP Planning</span><span class="tag">Python</span></div>
+          </div>
+        </article>
+
+        <article class="tl-entry anim-in">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div class="tl-left">
+                <div class="tl-company-row">
+                  <img class="co-logo" src="https://media.licdn.com/dms/image/v2/D560BAQFMdgkjmsLgLw/company-logo_200_200/B56ZoVGk2tHIAI-/0/1761290641122/tech_mahindra_logo?e=1781136000&v=beta&t=hSiJoPYKTrwk1V5u-Sd5InzJPPIN3ZdvgMTkZfXQkGY" alt="Tech Mahindra" onerror="this.style.display='none'">
+                  <span class="co-name">Tech Mahindra</span>
+                </div>
+                <p class="tl-role">Artificial Intelligence Intern</p>
+              </div>
+              <div class="tl-right">
+                <p class="tl-period">September 2025 – October 2025</p>
+                <p class="tl-loc">Pune, India</p>
+              </div>
+            </div>
+            <div class="tl-divider"></div>
+            <p class="tl-desc">Contributed to research and development of AI-driven solutions. Assisted in data preprocessing, model experimentation and documentation to support business use cases and innovation initiatives.</p>
+            <div class="tags"><span class="tag">AI Research</span><span class="tag">Data Preprocessing</span><span class="tag">ML Models</span><span class="tag">Documentation</span></div>
+          </div>
+        </article>
+
+        <article class="tl-entry anim-in">
+          <div class="tl-dot"></div>
+          <div class="tl-card">
+            <div class="tl-top">
+              <div class="tl-left">
+                <div class="tl-company-row">
+                  <img class="co-logo" src="https://media.licdn.com/dms/image/v2/C4D0BAQEvSbWSLBxSPQ/company-logo_200_200/company-logo_200_200/0/1631311101093?e=1781136000&v=beta&t=hSJV-ODo3p6P-B9-p1kHZgkXuk7ySNb6aY3fFTaTEiQ" alt="DY Patil University" onerror="this.style.display='none'">
+                  <span class="co-name">DY Patil University</span>
+                </div>
+                <p class="tl-role">Student Coordinator — Training &amp; Placement Cell</p>
+              </div>
+              <div class="tl-right">
+                <p class="tl-period">May 2024 – February 2026</p>
+                <p class="tl-loc">Pune, India</p>
+              </div>
+            </div>
+            <div class="tl-divider"></div>
+            <p class="tl-desc">Coordinated placement drives and managed end-to-end communication between students and recruiting companies. Handled student registrations, maintained placement records, organized pre-placement talks and ensured smooth execution of on-campus recruitment processes.</p>
+            <div class="tags"><span class="tag">Stakeholder Management</span><span class="tag">Coordination</span><span class="tag">Communication</span><span class="tag">Excel</span><span class="tag">Documentation</span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 4 — PROJECTS ═══════════ -->
+  <section id="projects" class="section bg-cream">
+    <div class="container">
+      <p class="label">PROJECTS</p>
+      <h2 class="heading">Things I've Built</h2>
+
+      <div class="projects-stack">
+
+        <div class="proj-card anim-in">
+          <p class="proj-featured-label">FEATURED PROJECT</p>
+          <h3 class="proj-title proj-title-lg">ImpactAI — Student Mental Health Platform</h3>
+          <p class="proj-desc">An AI-powered anonymous mental health support platform for students featuring an intelligent chatbot called Zenith. Built with a React/Vite frontend, FastAPI backend, Google OAuth, Groq Cloud LLM integration and a TF-IDF + Logistic Regression ML pipeline for severity classification. Supports Student, Counselor and Admin roles.</p>
+          <div class="tags"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">TypeScript</span><span class="tag">FastAPI</span><span class="tag">SQLite</span><span class="tag">Google OAuth</span><span class="tag">Groq Cloud</span><span class="tag">LLM</span><span class="tag">scikit-learn</span></div>
+          <div class="proj-btns">
+            <a href="https://github.com/krishnasaner" target="_blank" rel="noopener" class="btn btn-outline-card">GitHub</a>
+            <a href="https://impactai-one.vercel.app/" target="_blank" rel="noopener" class="btn btn-solid-card">Deployment</a>
+          </div>
+        </div>
+
+        <div class="proj-card anim-in">
+          <h3 class="proj-title">Insulix — Diabetes Risk Predictor</h3>
+          <p class="proj-desc">An AI-powered clinical web app that predicts diabetes risk from 8 health indicators using a Logistic Regression model trained on the Pima Indians Diabetes Dataset. Fully deployed and live on Render.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">scikit-learn</span><span class="tag">Render</span></div>
+          <div class="proj-btns">
+            <a href="https://github.com/krishnasaner/Diabetes_prediction" target="_blank" rel="noopener" class="btn btn-outline-card">GitHub</a>
+            <a href="https://diabetes-prediction-p2an.onrender.com/" target="_blank" rel="noopener" class="btn btn-solid-card">Deployment</a>
+          </div>
+        </div>
+
+        <div class="proj-card anim-in">
+          <h3 class="proj-title">ImpactAI — Project Management Case Study</h3>
+          <p class="proj-desc">A comprehensive PM case study documenting the planning and execution of ImpactAI using Agile and Scrum methodologies. Covers sprint planning, backlog management, risk mitigation and stakeholder communication across frontend, backend and AI teams.</p>
+          <div class="tags"><span class="tag">Agile</span><span class="tag">Scrum</span><span class="tag">Jira</span><span class="tag">Notion</span><span class="tag">Risk Management</span><span class="tag">Stakeholder Communication</span></div>
+          <div class="proj-btns">
+            <span class="btn btn-disabled">Coming Soon</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 5 — SKILLS ═══════════ -->
+  <section id="skills" class="section bg-alt">
+    <div class="container">
+      <p class="label">SKILLS</p>
+      <h2 class="heading">What I Work With</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card anim-in">
+          <h3 class="skill-title">LANGUAGES</h3>
+          <div class="tags"><span class="tag pill">Python</span><span class="tag pill">JavaScript</span><span class="tag pill">SQL</span></div>
+        </div>
+        <div class="skill-card anim-in">
+          <h3 class="skill-title">FRAMEWORKS &amp; LIBRARIES</h3>
+          <div class="tags"><span class="tag pill">Flask</span><span class="tag pill">Django</span><span class="tag pill">FastAPI</span><span class="tag pill">React</span><span class="tag pill">LangChain</span><span class="tag pill">Pandas</span><span class="tag pill">Scikit-learn</span><span class="tag pill">Node.js</span></div>
+        </div>
+        <div class="skill-card anim-in">
+          <h3 class="skill-title">TOOLS &amp; PLATFORMS</h3>
+          <div class="tags"><span class="tag pill">Git</span><span class="tag pill">GitHub</span><span class="tag pill">Docker (basics)</span><span class="tag pill">Vercel</span><span class="tag pill">Render</span><span class="tag pill">Power BI</span><span class="tag pill">Jira</span><span class="tag pill">Notion</span><span class="tag pill">VS Code</span><span class="tag pill">Jupyter</span></div>
+        </div>
+        <div class="skill-card anim-in">
+          <h3 class="skill-title">DATABASES</h3>
+          <div class="tags"><span class="tag pill">SQL</span><span class="tag pill">PostgreSQL</span><span class="tag pill">MySQL</span><span class="tag pill">SQLite</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 6 — EDUCATION & CERTS ═══════════ -->
+  <section id="education" class="section bg-cream">
+    <div class="container">
+      <div class="edu-grid">
+
+        <div class="edu-col">
+          <h2 class="heading heading-sm">Education</h2>
+
+          <div class="edu-item anim-in">
+            <div class="edu-top">
+              <img class="co-logo" src="https://media.licdn.com/dms/image/v2/C4D0BAQEvSbWSLBxSPQ/company-logo_200_200/company-logo_200_200/0/1631311101093?e=1781136000&v=beta&t=hSJV-ODo3p6P-B9-p1kHZgkXuk7ySNb6aY3fFTaTEiQ" alt="DY Patil University" onerror="this.style.display='none'">
+              <div>
+                <h3 class="edu-inst">DY Patil University, Pune</h3>
+                <p class="edu-degree">B.Tech Computer Science Engineering</p>
+              </div>
+            </div>
+            <p class="edu-meta">August 2022 – May 2026</p>
+            <p class="edu-meta">CGPA: 7.64</p>
+          </div>
+
+          <div class="edu-item anim-in">
+            <div>
+              <h3 class="edu-inst">Late B.G. Kabra Junior College, Malegaon</h3>
+              <p class="edu-degree">Science (PCMB) Higher Secondary</p>
+            </div>
+            <p class="edu-meta">April 2020 – March 2022</p>
+            <p class="edu-meta">Percentage: 81.83%</p>
+          </div>
+        </div>
+
+        <div class="edu-col">
+          <h2 class="heading heading-sm">Certifications</h2>
+
+          <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/JPMorgan%20Chase%20Corporate/XiuvjcwqWRqH9oy38_JPMorgan%20Chase%20&%20Co._8PvQJCex44jBceypg_1726129705946_completion_certificate.pdf" target="_blank" rel="noopener" class="cert-card anim-in">
+            <div>
+              <p class="cert-title">Excel Skills Job Simulation</p>
+              <p class="cert-issuer">JP Morgan &amp; Co. via Forage</p>
+            </div>
+            <span class="cert-arrow">↗</span>
+          </a>
+
+          <a href="https://skillshop.exceedlms.com/student/award/jUVvLKip7X22GcDwmRjdi1dn" target="_blank" rel="noopener" class="cert-card anim-in">
+            <div>
+              <p class="cert-title">Fundamentals of Digital Marketing</p>
+              <p class="cert-issuer">Google</p>
+            </div>
+            <span class="cert-arrow">↗</span>
+          </a>
+
+          <a href="https://www.hackerrank.com/certificates/3a89ceadbec7" target="_blank" rel="noopener" class="cert-card anim-in">
+            <div>
+              <p class="cert-title">SQL (Advanced)</p>
+              <p class="cert-issuer">HackerRank</p>
+            </div>
+            <span class="cert-arrow">↗</span>
+          </a>
+
+          <a href="https://www.udemy.com/certificate/UC-1a4aef04-873a-4e2a-801e-699eada474b5/" target="_blank" rel="noopener" class="cert-card anim-in">
+            <div>
+              <p class="cert-title">Python for Data Science and ML</p>
+              <p class="cert-issuer">Udemy</p>
+            </div>
+            <span class="cert-arrow">↗</span>
+          </a>
+
+          <a href="https://www.udemy.com/certificate/UC-3b41b47e-4b6d-4df1-a49c-cee0bf414b95/" target="_blank" rel="noopener" class="cert-card anim-in">
+            <div>
+              <p class="cert-title">Complete Data Science, ML, DL &amp; NLP Bootcamp</p>
+              <p class="cert-issuer">Udemy</p>
+            </div>
+            <span class="cert-arrow">↗</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ SECTION 7 — CONTACT ═══════════ -->
+  <section id="contact" class="section contact-section">
+    <canvas id="contact-canvas"></canvas>
+    <div class="container contact-inner">
+      <h2 class="contact-heading anim-in">Let's Build Something</h2>
+      <p class="contact-sub anim-in">Open to full-time roles, internships and interesting conversations. Based in Pune, available across India.</p>
+
+      <div class="contact-pills anim-in">
+        <a href="mailto:sanerkrishna01@gmail.com" class="cpill">sanerkrishna01@gmail.com</a>
+        <a href="tel:+919130824287" class="cpill">+91 91308 24287</a>
+        <a href="https://www.linkedin.com/in/krishna-saner" target="_blank" rel="noopener" class="cpill">LinkedIn</a>
+        <a href="https://github.com/krishnasaner" target="_blank" rel="noopener" class="cpill">GitHub</a>
+      </div>
+
+      <p class="contact-footer">Built by Krishna Saner · 2026</p>
+    </div>
+  </section>
+
+  <script src="js/canvas.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
